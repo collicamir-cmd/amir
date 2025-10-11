@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FastLane Logistics</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --accent: #00bcd4;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --card: #1e293b;
+      --radius: 12px;
+      --ff: 'Segoe UI', sans-serif;
+    }
+    body {
+      margin: 0;
+      font-family: var(--ff);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    header, footer, section {
+      padding: 40px 20px;
+      max-width: 960px;
+      margin: auto;
+    }
+    .hero {
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 2.8em;
+      margin-bottom: 0.3em;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.2em;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background: var(--accent);
+      color: #000;
+      font-weight: bold;
+      border-radius: 8px;
+    }
+    .section-title {
+      font-size: 1.8em;
+      margin-bottom: 0.5em;
+      color: var(--accent);
+    }
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    .services, .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 8px;
+      margin-bottom: 16px;
+      border: none;
+      border-radius: 8px;
+      background: #0f1d32;
+      color: var(--text);
+    }
+    form button {
+      padding: 12px 20px;
+      background: var(--accent);
+      border: none;
+      border-radius: 8px;
+      color: #000;
+      font-weight: bold;
+    }
+    .social-links a {
+      margin-right: 15px;
+      font-size: 1.2em;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.9em;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <h1>FastLane Logistics</h1>
+    <p>Reliable Trucking & Freight Solutions Nationwide</p>
+    <a href="#contact" class="btn">Get in Touch</a>
+  </header>
+
+  <section>
+    <h2 class="section-title">About Us</h2>
+    <div class="card">
+      <p>At FastLane Logistics, we specialize in nationwide freight delivery, logistics planning, and fleet management. With a fleet of modern trucks and a dedicated team, we guarantee fast, secure, and on-time delivery across the country.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Long-Haul Trucking</h3>
+        <p>Efficient coast-to-coast delivery with real-time tracking and guaranteed timelines.</p>
+      </div>
+      <div class="card">
+        <h3>Warehousing</h3>
+        <p>Secure storage and fulfillment services to support your supply chain.</p>
+      </div>
+      <div class="card">
+        <h3>Expedited Shipping</h3>
+        <p>Priority freight solutions for time-sensitive deliveries.</p>
+      </div>
